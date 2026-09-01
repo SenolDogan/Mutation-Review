@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """
+BIB-26-1746 Figure 1A (schematic). Historical PROVEAN guide threshold only.
+Not an original patient cohort or board decision rule.
+
 Figure 2: Interpretation of PROVEAN Scores for Protein Variant Classification
 
 This script generates a density histogram visualizing the distribution of PROVEAN

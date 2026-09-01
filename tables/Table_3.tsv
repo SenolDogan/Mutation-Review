@@ -1,0 +1,9 @@
+# Table 3. What published method papers actually evaluated (not a ranked performance league table).
+Tools	Intended task	What the source paper reports	Typical benchmark labels	Somatic driver or MTB validation?	Key citation	Year
+SIFT	Conservation-based missense effect	Original method for deleterious substitutions. Later pipelines adopted ≤0.05 as a common guide, not a clinical standard	Mostly germline pathogenic vs benign	No. Not designed as an oncogenicity classifier	Ng & Henikoff [8]	2001
+PolyPhen-2	Missense damage from sequence and structure	Server paper: qualitative classes (benign / possibly / probably damaging)	Germline-oriented missense sets	No. Widely reused off-label in somatic reports	Adzhubei et al. [7]	2010
+PROVEAN	Coding substitutions and many indels	Web-server paper: −2.5 used as a default guide in many pipelines	Mixed coding-variant evaluations	No. Supportive annotation only	Choi & Chan [38]	2015
+REVEL	Ensemble pathogenicity of rare missense variants	Combines 13 tools. Authors report better discrimination than individual component methods on HGMD/ClinVar-style evaluations	Rare germline missense	No MTB outcome study. Component tools are correlated	Ioannidis et al. [10]	2016
+AlphaMissense	Proteome-wide missense pathogenicity	Deep-learning estimate across human missense variation, trained and evaluated in a genetic-disease context	Not somatic driver vs passenger	Does not establish oncogenicity or treatment. Some cancer-gene analyses are exploratory [12,70]	Cheng et al. [12]	2023
+CHASMplus	Cancer-type-specific driver missense prediction	Method paper on TCGA-scale somatic missense changes	Somatic driver versus passenger	Closer to the board task than germline VEPs, not a treatment rule	Tokheim & Karchin [19]	2019
+BoostDM	Gene- and tissue-specific somatic driver models	In silico saturation mutagenesis of cancer genes	Observed tumour mutations	Somatic driver modelling, not yet a standard MTB assay	Muiños et al. [20]	2021

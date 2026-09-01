@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """
+BIB-26-1746 Supplementary Figure S1 (background / SI). Mutation-class schematic.
+
 Figure 1: Comprehensive Mutation Analysis and Their Effects on Protein Structure
 
 This script generates a schematic diagram illustrating five types of genetic mutations

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """
+BIB-26-1746 Figure 1C (schematic). Historical REVEL 0.5 guide for rare-missense triage.
+Not an original patient cohort or board decision rule.
+
 Figure 4: REVEL Score Interpretation for Variant Classification
 
 This script generates a density histogram visualizing the distribution of REVEL

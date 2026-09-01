@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """
+BIB-26-1746 Figure 1B (schematic). MutationAssessor impact bands for score direction.
+Not an original patient cohort or board decision rule.
+
 Figure 3: MutationAssessor Functional Impact Score Interpretation
 
 This script generates a two-panel figure illustrating the MutationAssessor scoring
